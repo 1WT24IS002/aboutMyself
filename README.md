@@ -1,5 +1,5 @@
-Title:Ms.
-Full name: Dae haleema banu
+title:Ms.
+full name: Dae haleema banu
 USN:1WT24IS002
 Semester: Third
 Section :A
