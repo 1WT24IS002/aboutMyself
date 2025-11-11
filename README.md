@@ -1,11 +1,10 @@
-Title: Dae.
-FULL NAME: haleema
-USN: 1WT24IS002
+Title:Ms.
+Full name: Dae haleema banu
+USN:1WT24IS002
 Semester: Third
-Section: A
-Subject Name: Project Management With GIT
-Subject Code: BCS358C
-Academic Year: 2025-25
-Mobile No: 9019109448
+Section :A
+Subject name: Project management with GIT
+Subject code: BCS358C
+Academic year:2025-26
+Mobile No:9018109442
 Email ID: haleema.gitw@gmail.com
-
