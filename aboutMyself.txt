@@ -6,3 +6,7 @@ Section: A
 Branch : Infotrmation science engineering
 Year of admission: 2024
 Collage name: GITW
+SSLC: Wisdom international primary high school
+PUC: Al-furqan islamic pu collage
+UG Degree: 2nd year B.E Information science engineering
+
